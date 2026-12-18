@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 1.4.0 - Enhancement release - 2026-12-18
+
+- Added supported Python versions: 3.12, 3.13, 3.14
+- Makefile cleanup: release_info.json lines removed
+- Added setuptools<82.0.0 to requirements
+
 ## [Version 1.3.0](https://github.com/dataiku/dss-plugin-microstrategy/releases/tag/v1.3.0) - Feature release - 2023-04-19
 
 - Add URL selector in the credential preset
