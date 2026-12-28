@@ -10,8 +10,8 @@
     "supportLevel": "TIER2_SUPPORT",
     "url": "https://www.dataiku.com/dss/plugins/info/microstrategy.html",
     "tags": [
-      "Connector",
-      "Visualization"
+      "Visualization",
+      "BI"
     ]
   },
   "params": [
